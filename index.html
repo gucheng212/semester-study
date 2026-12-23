@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'self' blob:; frame-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#192754"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="自习室">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233a448e'/%3E%3Ccircle cx='41' cy='24' r='12' fill='%23ffedc6'/%3E%3Cpath d='M0 47L21 25L40 44L54 29L64 42V58H0Z' fill='%23878de3'/%3E%3Cpath d='M0 45L23 36L46 51L64 43V55Q64 64 50 64H14Q0 64 0 51Z' fill='%23192754'/%3E%3C/svg%3E">
+<title>自习室 · 私人资料库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 'Segoe UI','Microsoft YaHei',sans-serif;background:#eff2fc;color:#202c51}button,input,a{font:inherit}button,a{cursor:pointer}button{border:0;background:none;color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #8596ed} [hidden]{display:none!important}
+#gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px 16px;background:radial-gradient(ellipse at 30% 8%,#fff 0,transparent 68%),linear-gradient(130deg,#e5e8ff,#e9f0fe 55%,#faeef3)}
+form{width:min(420px,100%);box-shadow:0 26px 88px #1f327327,0 1px 3px #455da620;border-radius:26px;overflow:hidden;background:white}
+.mast{position:relative;background:#2c377c;color:white;padding:32px 30px;height:176px}.mast svg{position:absolute;inset:0;width:100%;height:100%}
+h1,.cap{position:relative;margin:0}.cap{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:3px;color:#edf1ff}.cap:before{content:"";width:20px;height:2px;background:#ffcd9b}h1{font-size:32px;margin-top:5px;letter-spacing:3px}
+.in{padding:25px 30px}label{font-weight:600}.row{position:relative;margin:9px 0 14px}
+input[type=password],input[type=text]{border:1px solid #dce0ee;outline:0;border-radius:12px;background:#f9faff;width:100%;padding:12px 64px 12px 14px;font-size:16px;color:#182757}
+input:focus{border-color:#606bce;box-shadow:0 0 0 3px #515ddb17}.row button{position:absolute;right:6px;top:0;height:100%;padding:0 9px;font-size:13px;color:#555bb7}
+.check{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:400;color:#526080}input[type=checkbox]{accent-color:#4a56cd;width:16px;height:16px;margin:0}
+#submit{display:block;width:100%;padding:13px;border-radius:12px;background:linear-gradient(110deg,#5568dc,#504cbf);color:white;box-shadow:0 6px 18px #5359d321;font-weight:600;margin-top:20px}
+#submit:disabled{opacity:.6}#result{display:block;min-height:23px;color:#687394;font-size:13px;text-align:center;margin-top:16px}#result.error{color:#b13c43}
+#app{height:100vh;height:100dvh;display:flex;flex-direction:column;background:#fff}nav{display:flex;align-items:center;justify-content:space-between;padding:calc(6px + env(safe-area-inset-top)) 12px 6px;background:#192754;color:white;font-size:14px;gap:10px}
+nav button,nav a{padding:6px 10px;color:white;border-radius:8px;background:#ffffff15;text-decoration:none;white-space:nowrap}nav b{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:13px}iframe{width:100%;flex:1;min-height:0;border:0}#hint{padding:10px;text-align:center;color:#394889;background:#eef0ff;font-size:14px}
+#pdf{margin:auto;text-align:center;padding:28px}#pdf a{display:inline-block;color:#fff;background:#505cc6;border-radius:12px;text-decoration:none;padding:12px 26px}#pdf p{color:#657091;font-size:14px}
+@media(max-width:480px){.in{padding:23px}.mast{height:156px;padding:26px 24px}nav{gap:6px;padding-inline:8px}}
+</style></head>
+<body>
+<div id="gate">
+<form id="login">
+<div class="mast">
+<svg viewBox="0 0 420 176" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="d" x2="1" y2=".4"><stop stop-color="#212e70"/><stop offset=".58" stop-color="#666cc8"/><stop offset="1" stop-color="#efafba"/></linearGradient><radialGradient id="g"><stop stop-color="#ffca94"/><stop offset="1" stop-color="#ffd293" stop-opacity="0"/></radialGradient></defs>
+<path fill="url(#d)" d="M0 0H420V176H0Z"/><circle cx="322" cy="83" r="111" fill="url(#g)"/><circle cx="322" cy="83" r="36" fill="#fff0c9"/>
+<path d="M204 55q6 0 9 4 2-6 8-7m7-13q5 0 7 3 2-5 7-5" fill="none" stroke="#303365" stroke-width="2"/>
+<g id="land"></g></svg>
+<div class="cap">私人资料库</div><h1>自习室</h1></div>
+<div class="in"><label for="pw">访问密码</label><div class="row"><input type="password" id="pw" placeholder="输入你的独立密码" autocomplete="current-password" required maxlength="256"><button id="show" type="button">显示</button></div>
+<label class="check"><input type="checkbox" id="stay">仅在个人设备上记住解锁状态 7 天</label>
+<button id="submit" type="submit" disabled>解锁资料库　→</button>
+<output id="result" aria-live="polite">正在连接资料库…</output></div>
+</form></div>
+<div id="app" hidden><nav><button id="back" hidden>‹ 返回目录</button><b id="where">自习室</b><button id="lock">锁定并清除授权</button></nav><div id="hint" role="status" hidden></div>
+<iframe id="home" title="资料目录"></iframe><iframe id="reader" title="阅读" hidden></iframe>
+<div id="pdf" hidden><a id="openPDF" target="_blank" rel="noopener">打开 PDF ↗</a><p>使用浏览器内置阅读器查看。阅读后可返回此页。</p></div></div>
+<script>
+'use strict'
+const $=id=>document.getElementById(id), utf=new TextEncoder(), txt=new TextDecoder()
+let seed=35, rnd=()=>((seed=seed*16807%2147483647)/2147483647)
+for(let i=0;i<72;i++)$('land').innerHTML+='<circle fill="white" opacity="'+rnd()+'" cx="'+rnd()*420+'" cy="'+rnd()*103+'" r="'+(.2+rnd()*.85)+'"/>'
+;['#9986c7','#6968bb','#474e9b','#2e3979','#192754'].forEach((color,i)=>{
+ let d='M0 180',trees=''
+ for(let x=0;x<=420;x+=2){
+ let y=86+i*17+Math.sin(x/51+i)*12+Math.sin(x/21+i*2)*6+Math.sin(x/5)*2+rnd()*2+23*Math.exp(-((x-317)**2)/2900)
+ d+='L'+x+' '+y
+ if(i>1&&rnd()<.6){let h=2+rnd()**2*(i-1)*14
+ trees+='M'+x+' '+(y-h)+'l'+h*.08+' '+h*.48+'h-'+h*.04+'l'+h*.09+' '+h*.31+'h-'+h*.05+'l'+h*.09+' '+(h*.35+3)+'h-'+h*.34+'l'+h*.09+' -'+(h*.35+3)+'h-'+h*.05+'l'+h*.09+' -'+h*.31+'h-'+h*.04+'Z'}
+ }
+ $('land').innerHTML+='<path fill="'+color+'" d="'+d+'L420 180Z'+trees+'"/>'
+})
+let key,entry,catalog,rootURL,readingURL,serial=0,version,cache,expiry
+const message=(s,error=false)=>{$('result').textContent=s;$('result').className=error?'error':''}
+const dbname='semester-study-v1'
+function saved(action,value){
+ return new Promise((ok,no)=>{
+ const req=indexedDB.open(dbname,1);req.onupgradeneeded=()=>req.result.createObjectStore('keys')
+ req.onerror=()=>no(req.error);req.onblocked=()=>no(Error())
+ req.onsuccess=()=>{
+ const db=req.result,tx=db.transaction('keys','readwrite'),s=tx.objectStore('keys')
+ try{
+ const op=action==='save'?s.put(value,'device'):action==='clear'?s.delete('device'):s.get('device')
+ tx.oncomplete=()=>{db.close();ok(op.result)}
+ tx.onabort=()=>{db.close();no(tx.error)}
+ }catch(e){db.close();no(e)}
+ }
+ })
+}
+async function get(id){
+ if(!/^(entry|[0-9a-f]{32})$/.test(id))throw Error('invalid')
+ const resp=await fetch('./'+id+'.bin',{cache:'no-store',credentials:'omit',redirect:'error'})
+ if(!resp.ok)throw Error('HTTP '+resp.status)
+ return new Uint8Array(await resp.arrayBuffer())
+}
+async function openData(k,id,raw){
+ const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:raw.slice(0,12),additionalData:utf.encode('study/v1/'+id)},k,raw.subarray(12))
+ return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()
+}
+async function derive(password){
+ const material=await crypto.subtle.importKey('raw',utf.encode(password),'PBKDF2',false,['deriveKey'])
+ return crypto.subtle.deriveKey({name:'PBKDF2',salt:entry.slice(0,16),iterations:1200000,hash:'SHA-256'},material,{name:'AES-GCM',length:256},false,['decrypt'])
+}
+function hint(s){$('hint').hidden=!s;$('hint').textContent=s}
+function resetReader(){
+ ++serial;$('reader').hidden=true;$('reader').removeAttribute('src')
+ $('pdf').hidden=true;$('openPDF').removeAttribute('href')
+ if(readingURL)URL.revokeObjectURL(readingURL)
+ readingURL=null;$('back').hidden=true;$('where').textContent='自习室';$('home').hidden=false;hint('')
+}
+async function read(name,title){
+ resetReader()
+ const id=catalog.files[name],seq=serial
+ $('back').hidden=false;$('where').textContent=title;hint('正在读取并解密…')
+ try{
+ const bytes=await openData(key,id,await get(id))
+ if(seq!==serial)return
+ const isPDF=name.endsWith('.pdf')
+ readingURL=URL.createObjectURL(new Blob([bytes],{type:isPDF?'application/pdf':'text/html;charset=utf-8'}))
+ hint('');$('home').hidden=true
+ if(isPDF){$('pdf').hidden=false;$('openPDF').href=readingURL}
+ else{$('reader').src=readingURL;$('reader').hidden=false}
+ }catch(e){if(seq===serial)hint('读取失败，请检查网络后重新点选资料。')}
+}
+function bind(){
+ if(!catalog||!key||!$('home').getAttribute('src'))return
+ $('home').contentDocument.addEventListener('click',e=>{
+ const a=e.target.closest('a');if(!a)return
+ const name=a.getAttribute('href')
+ if(!Object.hasOwn(catalog.files,name))return
+ e.preventDefault();read(name,(a.closest('section')?.querySelector('strong')?.textContent||'')+' '+a.textContent.trim())
+ },true)
+}
+$('home').onload=bind
+async function unlock(k,remember,until){
+ const info=JSON.parse(txt.decode(await openData(k,'entry',entry.subarray(16))))
+ let warn=''
+ if(remember)try{await saved('save',{key:k,version,until})}catch{warn='此浏览器无法记住授权，本次仍可使用。'}
+ key=k;catalog=info;expiry=until
+ rootURL=URL.createObjectURL(new Blob([info.html],{type:'text/html;charset=utf-8'}))
+ $('home').src=rootURL;$('pw').value='';$('gate').hidden=true;$('app').hidden=false;hint(warn)
+}
+$('show').onclick=()=>{const p=$('pw');p.type=p.type==='password'?'text':'password';$('show').textContent=p.type==='password'?'显示':'隐藏'}
+$('login').onsubmit=async e=>{
+ e.preventDefault();if($('submit').disabled)return
+ $('submit').disabled=true;message('正在本机验证…')
+ try{await unlock(await derive($('pw').value),$('stay').checked,Date.now()+7*86400000)}
+ catch{message('密码不正确或密文不完整，请重试。',true);$('pw').select()}
+ finally{$('submit').disabled=false}
+}
+$('back').onclick=resetReader
+async function lock(){
+ key=catalog=null;resetReader();$('home').removeAttribute('src')
+ if(rootURL)URL.revokeObjectURL(rootURL)
+ $('app').hidden=true;$('gate').hidden=false;$('stay').checked=false;$('pw').type='password';$('show').textContent='显示'
+ message('已锁定。请同时关闭已打开的 PDF 标签。')
+ try{await saved('clear')}catch{message('已锁定。请清除此站点的浏览器数据以撤销本机授权。',true)}
+}
+$('lock').onclick=lock
+function checkExpiry(){if(key&&Date.now()>=expiry)lock()}
+document.addEventListener('visibilitychange',checkExpiry);setInterval(checkExpiry,60000)
+async function start(){
+ if(!window.crypto?.subtle||!window.DecompressionStream){message('请使用新版 Safari、Edge 或 Chrome 浏览器。',true);return}
+ try{entry=await get('entry');if(entry.length<50)throw Error()}catch{message('资料库暂时不可用，请稍后刷新。',true);return}
+ version=entry.slice(0,16).join('.')
+ try{cache=await saved('load');if(cache?.version===version&&cache.until>Date.now())await unlock(cache.key,false,cache.until)
+ else if(cache)await saved('clear')}catch{}finally{cache=null}
+ $('submit').disabled=false;message('密码仅在本机用于解密')
+}
+start()
+</script></body></html>
